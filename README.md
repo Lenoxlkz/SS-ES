@@ -4,15 +4,19 @@ Sitio fan de la comunidad hispanohablante de **Shadow Slave**, la novela web de
 fantasía oscura y progresión escrita por **Guiltythree** y publicada en
 [Webnovel](https://www.webnovel.com/book/shadow-slave_22196546206090805).
 
-> **Importante — qué es y qué no es este proyecto.** SS·ES es un proyecto de
-> fans, sin afiliación oficial con el autor o la plataforma. **No aloja ni
-> distribuye la novela ni su traducción**: la traducción y la publicación son
-> derechos exclusivos del autor. El sitio informa sobre la obra, reúne a la
-> comunidad y **apunta toda la lectura hacia los canales oficiales**, que es la
-> forma directa de apoyarla. Los aportes de la comunidad son contenido original
-> de fans (teorías, análisis, reseñas, glosario, fan art enlazado), nunca texto
-> de la obra. Si eres el autor o su representante, abre un *Issue* en este
-> repositorio y atenderemos cualquier solicitud con prioridad.
+> **Importante — qué es y qué no es este proyecto.** SS·ES es un **proyecto
+> independiente de fans**: no está afiliado ni respaldado oficialmente por
+> Guiltythree o Webnovel. La reproducción, traducción y distribución de
+> *Shadow Slave* están sujetas a los derechos de propiedad intelectual y a las
+> autorizaciones correspondientes de sus titulares. SS·ES **no aloja ni
+> distribuye capítulos de la obra**: informa sobre ella, reúne a la comunidad
+> y **apunta toda la lectura hacia las plataformas oficiales**, que es la forma
+> directa de apoyarla. Los aportes de la comunidad son contenido original de
+> fans (teorías, análisis, reseñas, glosario, fan art enlazado); expresamente
+> no se aceptan capítulos completos, fragmentos extensos de la novela,
+> traducciones no autorizadas ni copias del trabajo de otros traductores sin
+> permiso. Si eres un titular de derechos o su representante, abre un *Issue*
+> en este repositorio y atenderemos cualquier solicitud con prioridad.
 
 ## Secciones del sitio
 
@@ -120,6 +124,11 @@ responsive (escritorio, tableta y móvil) y respeta `prefers-reduced-motion`.
   se publica oficialmente en Webnovel y en edición impresa por Simon &
   Schuster.
 - Código del sitio: comunidad SS·ES, licencia MIT ([LICENSE](LICENSE)).
+- **Alcance de la licencia MIT**: se aplica al código original de SS·ES. No
+  concede permisos sobre *Shadow Slave*, sus personajes, ilustraciones, marcas
+  ni otros materiales protegidos.
+- **Identidad visual**: el logotipo (media luna) y los recursos gráficos del
+  sitio son creaciones originales del proyecto, sin material de terceros.
 - Fuentes de información usadas en las páginas: Webnovel, China Daily HK,
   Simon & Schuster, Shadow Slave Wiki (Fandom) y Reddit — citadas con enlace al
   pie de [obra.html](obra.html).

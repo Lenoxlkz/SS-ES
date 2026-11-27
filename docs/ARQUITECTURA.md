@@ -110,6 +110,10 @@ Si la rama cambia a la vez (conflicto), reintenta hasta 3 veces con base nueva.
   esperado.
 - **Anonimato real**: los aportes anónimos no registran autor ni cuenta en los
   datos públicos.
+- **Reglas de contenido**: la página de Aportes y el formulario rechazan
+  expresamente capítulos completos, fragmentos extensos de la novela,
+  traducciones no autorizadas y copias del trabajo de otros traductores sin
+  permiso; el equipo revisa y retira lo que se cuele.
 
 ## El futuro: capítulos solo con permiso
 
