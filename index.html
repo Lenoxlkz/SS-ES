@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="negro-rojo">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SS·ES — Inicio · Shadow Slave en español</title>
+  <meta name="description" content="SS·ES: comunidad hispanohablante de fans de Shadow Slave (Guiltythree). Información verificada de la obra y el autor, glosario en español, dónde leer oficialmente y aportes de la comunidad.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="SS·ES — Shadow Slave en español">
+  <meta property="og:description" content="Comunidad hispanohablante de Shadow Slave: obra, autor, glosario y aportes de fans. La novela se lee oficialmente en Webnovel.">
+  <meta property="og:url" content="https://lenoxlkz.github.io/SS-ES/">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>
+    (function () { try { var t = localStorage.getItem("sses-tema"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) { } })();
+  </script>
+</head>
+<body>
+  <a class="omitir" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera" id="cabecera">
+    <div class="contenedor cabecera-int">
+      <a class="marca" href="index.html">
+        <svg class="marca-simbolo" width="26" height="26" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <defs>
+            <mask id="mMarca"><rect width="64" height="64" fill="#fff"/><circle cx="44" cy="22" r="16" fill="#000"/></mask>
+          </defs>
+          <circle cx="31" cy="33" r="21" fill="currentColor" mask="url(#mMarca)"/>
+        </svg>
+        <span class="marca-texto">SS<b>·</b>ES</span>
+      </a>
+
+      <nav class="navegacion" aria-label="Principal">
+        <a href="index.html" aria-current="page">Inicio</a>
+        <a href="obra.html">Obra y Autor</a>
+        <a href="leer.html">Dónde Leer</a>
+        <a href="aportes.html">Aportes</a>
+      </nav>
+
+      <div class="cabecera-acciones">
+        <details class="tema" id="tema">
+          <summary aria-label="Cambiar tema de color">
+            <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/>
+              <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/>
+            </svg>
+            <span class="tema-actual" id="temaActual">Negro y Rojo</span>
+          </summary>
+          <div class="tema-menu">
+            <button type="button" class="tema-opcion" data-tema-bot="negro-rojo"><span class="tema-bola" style="background:linear-gradient(135deg,#0a0a0b 55%,#d92332 55%)"></span>Negro y Rojo</button>
+            <button type="button" class="tema-opcion" data-tema-bot="negro-dorado"><span class="tema-bola" style="background:linear-gradient(135deg,#0a0906 55%,#d4a531 55%)"></span>Negro y Dorado</button>
+            <button type="button" class="tema-opcion" data-tema-bot="oscuro"><span class="tema-bola" style="background:linear-gradient(135deg,#0f131a 55%,#6d94f5 55%)"></span>Oscuro</button>
+            <button type="button" class="tema-opcion" data-tema-bot="claro"><span class="tema-bola" style="background:linear-gradient(135deg,#f6f4f1 55%,#a91f26 55%)"></span>Claro</button>
+            <button type="button" class="tema-opcion" data-tema-bot="verde-blanco"><span class="tema-bola" style="background:linear-gradient(135deg,#f2f6f0 55%,#2e7d4f 55%)"></span>Verde y Blanco</button>
+          </div>
+        </details>
+
+        <button class="menu-boton" id="menuBoton" type="button" aria-expanded="false" aria-controls="navegacion" aria-label="Abrir o cerrar el menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ============ Dashboard / Hero ============ -->
+    <section class="hero">
+      <svg class="hero-sombra" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <defs>
+          <mask id="mHero"><rect width="64" height="64" fill="#fff"/><circle cx="40" cy="24" r="17" fill="#000"/></mask>
+        </defs>
+        <circle cx="30" cy="34" r="22" fill="currentColor" mask="url(#mHero)"/>
+      </svg>
+
+      <div class="contenedor">
+        <p class="hero-cinta surge surge-1">Sitio fan · No oficial · En español</p>
+        <h1 class="hero-titulo surge surge-2">Shadow Slave <span>Esclavo de las Sombras, en español</span></h1>
+        <p class="hero-bajada surge surge-3">
+          Bienvenido al punto de encuentro de la comunidad hispanohablante de la novela de
+          <strong>Guiltythree</strong>: información verificada sobre la obra y su autor, un glosario
+          para unificar el vocabulario, enlaces para leerla donde el autor la publica y aportes
+          de fans. Aquí no se aloja la novela: <strong>se apunta a su lectura oficial</strong>,
+          que es la forma directa de apoyarla.
+        </p>
+        <div class="hero-botones surge surge-4">
+          <a class="boton" href="obra.html">Explorar la obra</a>
+          <a class="boton-sec" href="leer.html">Dónde leerla oficialmente</a>
+          <a class="boton-sec" href="aportes.html">Aportar a la comunidad</a>
+        </div>
+        <ul class="chips">
+          <li class="chip">En emisión</li>
+          <li class="chip">Fantasía oscura</li>
+          <li class="chip">Progresión</li>
+          <li class="chip">Publicación casi diaria</li>
+          <li class="chip">Original en inglés</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ La obra, el autor, dónde leer y aportes ============ -->
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="seccion-cab">
+          <h2>Explora el sitio</h2>
+          <p class="sub">Cuatro puertas de entrada: la obra, su creador, la lectura oficial y tu espacio como fan.</p>
+        </div>
+        <div class="rejilla">
+          <article class="tarjeta">
+            <h3>La obra</h3>
+            <p>Ficha completa de <em>Shadow Slave</em>: sinopsis sin spoilers, género, estado, extensión y el mundo del Hechizo, la Primera Pesadilla y el Reino del Sueño.</p>
+            <a class="enlace" href="obra.html">Ver ficha de la obra →</a>
+          </article>
+          <article class="tarjeta">
+            <h3>El autor</h3>
+            <p>Quién está detrás del seudónimo Guiltythree, su camino de guionista de videojuegos a autor estelar de Webnovel y los premios que la obra ha cosechado.</p>
+            <a class="enlace" href="obra.html#autor">Conocer a Guiltythree →</a>
+          </article>
+          <article class="tarjeta">
+            <h3>Dónde leer</h3>
+            <p>Webnovel web y app, además de la edición impresa del Libro 1. Leer en la fuente oficial es apoyar directamente al autor.</p>
+            <a class="enlace" href="leer.html">Ir a la lectura oficial →</a>
+          </article>
+          <article class="tarjeta">
+            <h3>Aportes de fans</h3>
+            <p>Teorías, análisis, reseñas y propuestas de glosario, firmados o anónimos. Cada aporte se guarda en el repositorio y república el sitio.</p>
+            <a class="enlace" href="aportes.html">Ver y enviar aportes →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Cómo funciona el sitio ============ -->
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="seccion-cab">
+          <h2>Cómo funciona este sitio</h2>
+          <p class="sub">Una experiencia simple para el visitante; detrás, un sistema que recibe, valida, guarda y publica cada aporte.</p>
+        </div>
+        <div class="rejilla">
+          <article class="tarjeta">
+            <h3>GitHub — el almacén</h3>
+            <p>El repositorio público guarda el código del sitio y los datos de la comunidad por separado. Cada aporte es un archivo JSON con identificador, contenido y fecha: un historial versionado de los cambios.</p>
+          </article>
+          <article class="tarjeta">
+            <h3>GitHub Pages — la vitrina</h3>
+            <p>Cada cambio en el repositorio dispara una nueva compilación de Pages. La biblioteca crece mediante cambios reales en su propio repositorio, y el sitio siempre refleja el último estado.</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Worker + Turnstile — la puerta</h3>
+            <p>Un Cloudflare Worker recibe los envíos por HTTPS, valida el texto, aplica límites anti-spam y verifica el desafío Turnstile antes de pedirle a GitHub que guarde el cambio con una credencial privada.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Recientes ============ -->
+    <section class="seccion" id="recientes-seccion">
+      <div class="contenedor">
+        <div class="seccion-cab">
+          <h2>Recientes de la comunidad</h2>
+          <p class="sub">Los últimos 25 aportes publicados por fans: teorías, análisis, reseñas, fan art y más. Haz clic en «Leer» para verlos completos.</p>
+        </div>
+        <div class="rejilla" id="recientes">
+          <div class="estado">Cargando aportes…</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Aviso de derechos ============ -->
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="aviso">
+          <h3>Derechos y respeto por la obra</h3>
+          <p>
+            SS·ES es un proyecto de fans, <strong>sin afiliación oficial</strong> con Guiltythree,
+            Webnovel o Yuewen Group. <strong>No alojamos ni distribuimos</strong> la novela ni su
+            traducción: la traducción y la publicación son derechos exclusivos del autor. Lo que
+            hacemos es informar, reunir a la comunidad en español y llevar el tráfico de lectura
+            hacia la <a href="leer.html">fuente oficial</a>, que es donde cada lectura apoya la obra.
+          </p>
+          <p>
+            Los aportes de esta comunidad son contenido original de fans (teorías, análisis, reseñas,
+            arte propio) y se publican con firma o de forma anónima, siempre respetando los derechos
+            del autor. Si eres el autor o su representante y deseas reportar o pedir un cambio,
+            escríbenos a través de los <em>Issues</em> del repositorio de GitHub y atenderemos la
+            solicitud con prioridad.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-int">
+      <p class="pie-marca">SS·ES — sitio fan no oficial</p>
+      <p>
+        <strong>Shadow Slave</strong> y todo su universo pertenecen a <strong>Guiltythree</strong>.
+        Este sitio no aloja ni distribuye la novela ni su traducción: la obra se lee oficialmente en
+        <a href="https://www.webnovel.com/book/shadow-slave_22196546206090805" target="_blank" rel="noopener noreferrer">Webnovel</a>.
+        Los textos de la comunidad son obra de sus respectivos autores y se publican abiertamente en el repositorio.
+      </p>
+      <nav class="pie-nav" aria-label="Pie de página">
+        <a href="index.html">Inicio</a>
+        <a href="obra.html">Obra y Autor</a>
+        <a href="leer.html">Dónde Leer</a>
+        <a href="aportes.html">Aportes</a>
+        <a href="https://github.com/Lenoxlkz/SS-ES" target="_blank" rel="noopener noreferrer">Repositorio en GitHub</a>
+      </nav>
+      <p class="pie-nota">© <span id="anio">2026</span> Comunidad SS·ES · Código del sitio bajo licencia MIT · Hecho por fans, para fans.</p>
+    </div>
+  </footer>
+
+  <!-- Visor de aportes -->
+  <dialog class="dialogo" id="visorAporte" aria-labelledby="visorTitulo">
+    <div class="dialogo-cab">
+      <h3 id="visorTitulo">Aporte</h3>
+      <button type="button" class="dialogo-x" data-cerrar-dialogo aria-label="Cerrar">✕</button>
+    </div>
+    <div class="dialogo-cont">
+      <p class="dialogo-meta" id="visorMeta"></p>
+      <p class="mensaje" id="visorEstado" hidden></p>
+      <p class="visor-texto" id="visorTexto" hidden></p>
+    </div>
+  </dialog>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/datos.js"></script>
+  <script>
+    (function () {
+      var lista = document.getElementById("recientes");
+      if (lista && window.SS_ES_DATOS) window.SS_ES_DATOS.renderRecientes(lista);
+    })();
+  </script>
+</body>
+</html>

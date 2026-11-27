@@ -1,0 +1,32 @@
+# ============================================================
+# SS·ES — Configuración del Worker de aportes
+# Despliegue: npx wrangler deploy   (ver worker/README.md)
+# ============================================================
+
+name = "ss-es-aportes"
+main = "worker.js"
+compatibility_date = "2024-09-23"
+
+[vars]
+# Repositorio y rama donde el Worker guarda los aportes
+GH_REPO = "Lenoxlkz/SS-ES"
+GH_BRANCH = "main"
+
+# Único origen autorizado para llamar al Worker (CORS).
+# Si más adelante el sitio se sirve desde un dominio propio, cámbialo aquí.
+ALLOWED_ORIGIN = "https://lenoxlkz.github.io"
+
+# ------------------------------------------------------------
+# SECRETOS (no van en este archivo; configurar uno a uno con):
+#   npx wrangler secret put GH_TOKEN
+#   npx wrangler secret put SESSION_SECRET
+#   npx wrangler secret put TURNSTILE_SECRET
+#   npx wrangler secret put USERS
+#
+# GH_TOKEN         -> token fino de GitHub, permiso "Contents: Read and write"
+#                     SOLO en el repositorio SS-ES, con expiración corta.
+# SESSION_SECRET   -> cadena aleatoria (openssl rand -hex 32)
+# TURNSTILE_SECRET -> clave secreta del widget Turnstile de Cloudflare
+# USERS            -> JSON {"users":[{"u":"...","s":"...","h":"..."}]}
+#                     generado con: node worker/hash-clave.mjs <usuario> "<contraseña>"
+# ------------------------------------------------------------

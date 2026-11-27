@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "actualizada": "2026-11-27T00:00:00.000Z",
+  "aportes": [
+    {
+      "id": "ap-bienvenida",
+      "tipo": "anuncio",
+      "titulo": "Bienvenida a SS·ES — la comunidad de Shadow Slave en español",
+      "autor": "Equipo SS·ES",
+      "anonimo": false,
+      "fecha": "2026-11-27T00:00:00.000Z",
+      "caracteres": 620
+    }
+  ]
+}

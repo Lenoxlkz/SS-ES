@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="negro-rojo">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SS·ES — Aportes de la comunidad</title>
+  <meta name="description" content="Teorías, análisis, reseñas y fan art de la comunidad hispanohablante de Shadow Slave. Firma tus aportes o publícalos en anónimo; cada aporte se guarda en el repositorio del sitio.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Aportes de la comunidad — SS·ES">
+  <meta property="og:description" content="Envía tus teorías, análisis, reseñas y fan art de Shadow Slave. Firma tus aportes o mantén el anonimato.">
+  <meta property="og:url" content="https://lenoxlkz.github.io/SS-ES/aportes.html">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>
+    (function () { try { var t = localStorage.getItem("sses-tema"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) { } })();
+  </script>
+</head>
+<body>
+  <a class="omitir" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera" id="cabecera">
+    <div class="contenedor cabecera-int">
+      <a class="marca" href="index.html">
+        <svg class="marca-simbolo" width="26" height="26" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <defs>
+            <mask id="mMarca"><rect width="64" height="64" fill="#fff"/><circle cx="44" cy="22" r="16" fill="#000"/></mask>
+          </defs>
+          <circle cx="31" cy="33" r="21" fill="currentColor" mask="url(#mMarca)"/>
+        </svg>
+        <span class="marca-texto">SS<b>·</b>ES</span>
+      </a>
+
+      <nav class="navegacion" aria-label="Principal">
+        <a href="index.html">Inicio</a>
+        <a href="obra.html">Obra y Autor</a>
+        <a href="leer.html">Dónde Leer</a>
+        <a href="aportes.html" aria-current="page">Aportes</a>
+      </nav>
+
+      <div class="cabecera-acciones">
+        <details class="tema" id="tema">
+          <summary aria-label="Cambiar tema de color">
+            <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/>
+              <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/>
+            </svg>
+            <span class="tema-actual" id="temaActual">Negro y Rojo</span>
+          </summary>
+          <div class="tema-menu">
+            <button type="button" class="tema-opcion" data-tema-bot="negro-rojo"><span class="tema-bola" style="background:linear-gradient(135deg,#0a0a0b 55%,#d92332 55%)"></span>Negro y Rojo</button>
+            <button type="button" class="tema-opcion" data-tema-bot="negro-dorado"><span class="tema-bola" style="background:linear-gradient(135deg,#0a0906 55%,#d4a531 55%)"></span>Negro y Dorado</button>
+            <button type="button" class="tema-opcion" data-tema-bot="oscuro"><span class="tema-bola" style="background:linear-gradient(135deg,#0f131a 55%,#6d94f5 55%)"></span>Oscuro</button>
+            <button type="button" class="tema-opcion" data-tema-bot="claro"><span class="tema-bola" style="background:linear-gradient(135deg,#f6f4f1 55%,#a91f26 55%)"></span>Claro</button>
+            <button type="button" class="tema-opcion" data-tema-bot="verde-blanco"><span class="tema-bola" style="background:linear-gradient(135deg,#f2f6f0 55%,#2e7d4f 55%)"></span>Verde y Blanco</button>
+          </div>
+        </details>
+
+        <button class="menu-boton" id="menuBoton" type="button" aria-expanded="false" aria-controls="navegacion" aria-label="Abrir o cerrar el menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ============ Intro y reglas ============ -->
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="seccion-cab">
+          <h2>Aportes de la comunidad</h2>
+          <p class="sub">Este es el espacio de los fans: teorías, análisis, reseñas, propuestas de glosario y fan art. Cada aporte se guarda en el repositorio del sitio con su fecha, y su publicación republica la página para toda la comunidad.</p>
+        </div>
+
+        <p>
+          Puedes aportar lo que un fan puede crear: <strong>teorías</strong> sobre el mundo y sus
+          misterios, <strong>análisis</strong> de personajes y arcos, <strong>reseñas</strong> para
+          recomendar la obra, <strong>propuestas de glosario</strong> para unificar los términos en
+          español y <strong>fan art</strong> original con enlace a tu publicación. Al enviar un
+          aporte eliges si firmarlo con tu nombre de miembro o publicarlo en anónimo: la decisión es
+          tuya y se respeta siempre.
+        </p>
+
+        <div class="aviso">
+          <h3>Lo que no es un aporte</h3>
+          <p>
+            <strong>No se publica la novela ni su traducción</strong> por este camino: ni capítulos,
+            ni volúmenes, ni resúmenes que copien su texto. La traducción y la distribución son
+            derechos de Guiltythree, y SS·ES existe para apoyar la lectura oficial, no para
+            sustituirla. Un aporte debe ser contenido original tuyo (o con permiso de quien lo
+            creó). Los envíos que no cumplan esto se retiran.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Cómo llega un aporte al sitio ============ -->
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="seccion-cab">
+          <h2>El recorrido de tu aporte</h2>
+          <p class="sub">Aunque la experiencia es simple, detrás hay un sistema que recibe, valida, guarda y publica.</p>
+        </div>
+        <ol class="pasos">
+          <li class="paso">
+            <h3>Escribes tu aporte y pulsas Enviar</h3>
+            <p>Eliges el tipo, pones título y contenido, y decides si firmas o lo publicas en anónimo.</p>
+          </li>
+          <li class="paso">
+            <h3>La página lo envía al Worker</h3>
+            <p>Tu navegador manda el contenido al Cloudflare Worker mediante una solicitud HTTPS segura.</p>
+          </li>
+          <li class="paso">
+            <h3>El Worker valida y filtra</h3>
+            <p>Comprueba tu sesión, el texto y sus límites, aplica límites de frecuencia anti-spam y verifica el desafío de Cloudflare Turnstile.</p>
+          </li>
+          <li class="paso">
+            <h3>GitHub recibe el cambio</h3>
+            <p>Con una credencial privada guardada como secreto en Cloudflare (nunca visible en el sitio), el Worker pide a GitHub que agregue tu aporte como un archivo JSON nuevo al repositorio.</p>
+          </li>
+          <li class="paso">
+            <h3>Pages republica el sitio</h3>
+            <p>GitHub guarda el cambio con su historial completo y ejecuta una nueva compilación de GitHub Pages.</p>
+          </li>
+          <li class="paso">
+            <h3>Tu aporte queda publicado</h3>
+            <p>En 1–3 minutos aparece en esta página y en el Dashboard, listo para que otros fans lo encuentren.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ Estado del sistema ============ -->
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="aviso" id="avisoConfig" hidden>
+          <h3>Sistema de aportes en preparación</h3>
+          <p>
+            El Worker todavía no está conectado, así que el envío está temporalmente desactivado.
+            El resto del sitio funciona con normalidad. Cuando el equipo termine la configuración
+            (ver <em>worker/README.md</em> en el repositorio), este aviso desaparecerá y el
+            formulario quedará activo.
+          </p>
+        </div>
+
+        <div class="sesion-fila" id="sesionFila" hidden>
+          <span class="sesion-chip" id="sesionChip">Sesión no iniciada.</span>
+          <span>
+            <button type="button" class="boton-sec boton-mini" id="abrirLogin">Iniciar sesión</button>
+            <button type="button" class="boton-sec boton-mini" id="cerrarSesion" hidden>Cerrar sesión</button>
+          </span>
+        </div>
+
+        <!-- Formulario de aporte -->
+        <form class="formulario" id="formAporte" novalidate>
+          <div class="campo">
+            <label class="campo-etiqueta" for="tipo">Tipo de aporte</label>
+            <select class="seleccion" id="tipo" name="tipo">
+              <option value="teoria">Teoría</option>
+              <option value="analisis">Análisis</option>
+              <option value="resena">Reseña</option>
+              <option value="glosario">Propuesta de glosario</option>
+              <option value="fanart">Fan art (con enlace)</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label class="campo-etiqueta" for="titulo">Título del aporte</label>
+            <input class="entrada" type="text" id="titulo" name="titulo" maxlength="120" required
+                   placeholder="Ej.: La Primera Pesadilla y el precio de despertar">
+            <p class="campo-ayuda">Máximo 120 caracteres. Se publica tal como lo escribas.</p>
+          </div>
+
+          <div class="campo">
+            <label class="campo-etiqueta" for="contenido">Contenido</label>
+            <textarea class="area" id="contenido" name="contenido" maxlength="20000" required
+                      placeholder="Escribe aquí tu teoría, análisis, reseña o propuesta…"></textarea>
+            <div class="campo-pie">
+              <p class="campo-ayuda">Mínimo 40 caracteres · Los enlaces se convierten automáticamente en clicables.</p>
+              <span class="contador" id="contador">0 / 20.000 caracteres</span>
+            </div>
+          </div>
+
+          <div class="campo">
+            <label class="campo-etiqueta" for="firma">Firma (opcional)</label>
+            <input class="entrada" type="text" id="firma" name="firma" maxlength="40"
+                   placeholder="Tu nombre de miembro o seudónimo de fan">
+            <p class="campo-ayuda">Si lo dejas vacío y no marcas anónimo, se usa tu cuenta de aporte.</p>
+          </div>
+
+          <label class="casilla">
+            <input type="checkbox" id="anonimo" name="anonimo">
+            <span>Publicar en <strong>anónimo</strong> (no se muestra ninguna firma ni usuario).</span>
+          </label>
+
+          <label class="casilla">
+            <input type="checkbox" id="original" name="original" required>
+            <span>Confirmo que este contenido es <strong>original mío</strong> o que tengo permiso para publicarlo, que no reproduce la novela ni su traducción, y acepto que se guarde y publique en el repositorio público de SS·ES.</span>
+          </label>
+
+          <div class="campo">
+            <span class="campo-etiqueta">Verificación anti-bot</span>
+            <div class="turnstile-caja" id="turnstileCaja">
+              <p class="campo-ayuda">La verificación de Cloudflare Turnstile aparecerá aquí cuando el sistema esté activo.</p>
+            </div>
+          </div>
+
+          <div class="botones-form">
+            <button class="boton" type="submit">Enviar aporte</button>
+            <button class="boton-sec" type="reset">Limpiar</button>
+          </div>
+
+          <p class="mensaje" id="mensajeForm" hidden></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ Recientes ============ -->
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="seccion-cab">
+          <h2>Aportes publicados</h2>
+          <p class="sub">Los últimos 25 aportes de la comunidad, del más nuevo al más antiguo. Haz clic en «Leer» para verlos completos.</p>
+        </div>
+        <div class="rejilla" id="recientes">
+          <div class="estado">Cargando aportes…</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Normas ============ -->
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="seccion-cab">
+          <h2>Normas de convivencia</h2>
+          <p class="sub">Pocas reglas, pero firmes: esto es una comunidad.</p>
+        </div>
+        <ul>
+          <li>Respeta a los demás fans y al autor: críticas al mundo de la obra sí, ataques a personas no.</li>
+          <li>Marcas los spoilers cuando hables de arcos recientes: quienes van atrasado también tienen derechos.</li>
+          <li>Sin contenido que reproduzca la novela o su traducción, y sin enlaces a sitios que la pirateen.</li>
+          <li>Nada de publicidad ajena a la comunidad ni spam: los límites automáticos y la revisión se encargan de lo demás.</li>
+          <li>El equipo puede retirar aportes que rompan estas normas; los cambios quedan en el historial del repositorio.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Diálogo de inicio de sesión -->
+  <dialog class="dialogo" id="dialogoLogin" aria-labelledby="tituloLogin">
+    <div class="dialogo-cab">
+      <h3 id="tituloLogin">Iniciar sesión</h3>
+      <button type="button" class="dialogo-x" data-cerrar-dialogo aria-label="Cerrar">✕</button>
+    </div>
+    <div class="dialogo-cont">
+      <p class="dialogo-meta">
+        Las cuentas de aporte las asigna el equipo del sitio. Si aún no tienes la tuya, pídela por
+        los canales de la comunidad.
+      </p>
+      <form class="formulario" id="formLogin" novalidate>
+        <div class="campo">
+          <label class="campo-etiqueta" for="loginUsuario">Usuario</label>
+          <input class="entrada" type="text" id="loginUsuario" name="usuario" autocomplete="username" required>
+        </div>
+        <div class="campo">
+          <label class="campo-etiqueta" for="loginClave">Contraseña</label>
+          <input class="entrada" type="password" id="loginClave" name="clave" autocomplete="current-password" required>
+        </div>
+        <p class="mensaje mensaje-error" id="mensajeLogin" hidden></p>
+        <div class="botones-form">
+          <button class="boton" type="submit">Entrar</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Visor de aportes -->
+  <dialog class="dialogo" id="visorAporte" aria-labelledby="visorTitulo">
+    <div class="dialogo-cab">
+      <h3 id="visorTitulo">Aporte</h3>
+      <button type="button" class="dialogo-x" data-cerrar-dialogo aria-label="Cerrar">✕</button>
+    </div>
+    <div class="dialogo-cont">
+      <p class="dialogo-meta" id="visorMeta"></p>
+      <p class="mensaje" id="visorEstado" hidden></p>
+      <p class="visor-texto" id="visorTexto" hidden></p>
+    </div>
+  </dialog>
+
+  <footer class="pie">
+    <div class="contenedor pie-int">
+      <p class="pie-marca">SS·ES — sitio fan no oficial</p>
+      <p>
+        <strong>Shadow Slave</strong> y todo su universo pertenecen a <strong>Guiltythree</strong>.
+        Este sitio no aloja ni distribuye la novela ni su traducción: la obra se lee oficialmente en
+        <a href="https://www.webnovel.com/book/shadow-slave_22196546206090805" target="_blank" rel="noopener noreferrer">Webnovel</a>.
+        Los textos de la comunidad son obra de sus respectivos autores y se publican abiertamente en el repositorio.
+      </p>
+      <nav class="pie-nav" aria-label="Pie de página">
+        <a href="index.html">Inicio</a>
+        <a href="obra.html">Obra y Autor</a>
+        <a href="leer.html">Dónde Leer</a>
+        <a href="aportes.html">Aportes</a>
+        <a href="https://github.com/Lenoxlkz/SS-ES" target="_blank" rel="noopener noreferrer">Repositorio en GitHub</a>
+      </nav>
+      <p class="pie-nota">© <span id="anio">2026</span> Comunidad SS·ES · Código del sitio bajo licencia MIT · Hecho por fans, para fans.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/datos.js"></script>
+  <script src="assets/js/aportes.js"></script>
+</body>
+</html>

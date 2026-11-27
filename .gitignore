@@ -1,0 +1,13 @@
+# Dependencias y cachés del Worker
+node_modules/
+.wrangler/
+.dev.vars
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

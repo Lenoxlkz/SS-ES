@@ -1,0 +1,10 @@
+{
+  "id": "ap-bienvenida",
+  "tipo": "anuncio",
+  "titulo": "Bienvenida a SS·ES — la comunidad de Shadow Slave en español",
+  "contenido": "¡Hola, Durmiente! Este es el primer aporte de SS·ES, y sirve como ejemplo de cómo funciona la biblioteca de la comunidad.\n\nSS·ES es un sitio hecho por fans para fans hispanohablantes de Shadow Slave, la novela de Guiltythree. Aquí no se aloja la obra: se apunta a su lectura oficial en Webnovel, que es donde cada lectura apoya directamente al autor. Lo que sí se publica aquí es contenido original de la comunidad: teorías, análisis, reseñas, propuestas de glosario y fan art con su enlace.\n\nSi quieres aportar, entra en la página de Aportes con la cuenta que te asignó el equipo, elige el tipo de aporte y escribe tu texto. Puedes firmarlo con tu nombre de miembro o publicarlo en anónimo, como prefieras. Cada aporte se guarda en el repositorio del sitio con su fecha, y su publicación republica la página para todos.\n\nBienvenido al Reino del Sueño. Empieza por la ficha de la obra y el glosario, y cuando tengas tu primera teoría… la comunidad te espera.",
+  "autor": "Equipo SS·ES",
+  "anonimo": false,
+  "fecha": "2026-11-27T00:00:00.000Z",
+  "caracteres": 620
+}

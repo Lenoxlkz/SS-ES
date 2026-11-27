@@ -1,0 +1,49 @@
+name: Validar datos
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  json:
+    name: JSON válido y manifiesto correcto
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+
+      - name: Validar la biblioteca de aportes
+        run: |
+          python3 - <<'PY'
+          import json, glob, sys
+
+          errores = []
+          archivos = sorted(glob.glob("data/**/*.json", recursive=True))
+          if not archivos:
+              errores.append("No se encontraron archivos JSON en data/")
+
+          for ruta in archivos:
+              try:
+                  with open(ruta, encoding="utf-8") as f:
+                      json.load(f)
+              except Exception as e:
+                  errores.append(f"{ruta}: JSON inválido ({e})")
+
+          try:
+              with open("data/aportes/index.json", encoding="utf-8") as f:
+                  manifest = json.load(f)
+              if "aportes" not in manifest or not isinstance(manifest["aportes"], list):
+                  errores.append("data/aportes/index.json: falta la lista 'aportes'")
+              for aporte in manifest["aportes"]:
+                  for campo in ("id", "tipo", "titulo", "fecha"):
+                      if campo not in aporte:
+                          errores.append(f"index.json: aporte sin el campo '{campo}'")
+          except FileNotFoundError:
+              errores.append("Falta data/aportes/index.json")
+
+          if errores:
+              print("\n".join(errores))
+              sys.exit(1)
+          print(f"OK: {len(archivos)} archivos JSON validados")
+          PY
